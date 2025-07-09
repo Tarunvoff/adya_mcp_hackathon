@@ -5,10 +5,10 @@
   "main": "build/index.js",
   "type": "module",
   "scripts": {
-    "build": "tsc",
-    "dev": "ts-node src/index.ts",
+    "build": "node init && tsc",
+    "dev": "node init && ts-node src/index.ts",
     "watch": "tsc --watch",
-    "start": "node build/index.js"
+    "start": "node init && node build/index.js"
   },
   "keywords": [
     "mcp",

@@ -18,6 +18,8 @@ from src.client_and_server_execution import client_and_server_execution
 import logging
 
 
+import utils.transport
+import utils.session
 # Configure clean logging
 logging.basicConfig(
     level=logging.INFO,

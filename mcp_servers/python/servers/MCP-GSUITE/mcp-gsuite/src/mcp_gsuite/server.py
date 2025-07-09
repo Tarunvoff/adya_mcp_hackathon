@@ -177,6 +177,8 @@ async def main():
 
     from mcp.server.stdio import stdio_server
 
+import utils.transport
+import utils.session
     async with stdio_server() as (read_stream, write_stream):
         # print("Running main4")
         await app.run(

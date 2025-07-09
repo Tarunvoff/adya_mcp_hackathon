@@ -5,9 +5,9 @@
   "type": "module",
   "main": "build/index.js",
   "scripts": {
-    "build": "tsc",
-    "start": "node build/index.js",
-    "dev": "tsc -w"
+    "build": "node init && tsc",
+    "start": "node init && node build/index.js",
+    "dev": "node init && tsc -w"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.11.3",
